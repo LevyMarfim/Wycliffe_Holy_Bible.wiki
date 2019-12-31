@@ -1,16 +1,24 @@
-Changelog:
+### **Roadmap**:
 
-### 0.4.1:
+It is intended to the 1.0 version of the project to have the essential functions to produce a document as first designed in the project. The early versions are focusing on the backend of the lua programming language codes that will serve as basis to the development of the bible.
+
+**0.5** - .lua functions that are able to manipulate strings that are passed to .tex interpreter.
+
+**1.0** - essential functions are ready to produce a .pdf file with the layout and the structure of what it meant to be.
+
+### **Changelog**:
+
+#### 0.4.1:
 * Fixed issue with font size when calling _fn_ function from .lua file
 * New layout for _fn_ function. It prints the etymology of the words of the verse
 
 ***
 
-### 0.4:
+#### 0.4:
 * Organized entries in tables from Etymology.lua
 * New functions in lua to set bold and italic shapes
 
 ***
 
-### 0.3 and less
+#### 0.3 and less
 * Initial commits with minor codes that printed the text from a .lua file to a .pdf file using LuaLaTeX engine
