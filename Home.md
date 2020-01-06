@@ -14,7 +14,7 @@ It is intended to the 1.0 version of the project to have the essential functions
 * Created modules to separate .lua files to its specific functions
 * Words referring to `God` are highlighted in small caps
 * .lua files better documented with plenty comments
-* New function in .lua file to print the etymologies of words in the verse by passing them as arguments
+* New function in .lua file to print the chapter, verses, and etymologies of words in the verse by passing them as arguments
 
 ***
 
