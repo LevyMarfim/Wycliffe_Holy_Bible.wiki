@@ -10,6 +10,14 @@ It is intended to the 1.0 version of the project to have the essential functions
 
 ### **Changelog**:
 
+#### 0.4.2 (Jan 6, 2020):
+* Created modules to separate .lua files to its specific functions
+* Words referring to God are highlighted in small caps
+* .lua files better documented with plenty comments
+* New function in .lua file to print the etymologies of words in the verse by passing them as arguments
+
+***
+
 #### 0.4.1 (Dec 29, 2019):
 * Fixed issue with font size when calling _fn_ function from .lua file
 * New layout for _fn_ function. It prints the etymology of the words of the verse
