@@ -10,6 +10,14 @@ It is intended to the 1.0 version of the project to have the essential functions
 
 ### **Changelog**:
 
+#### 0.5 (Jan 13, 2020):
+* .lua function that are able to manipulate strings that are passed to the .tex interpreter
+* Implemented the lettrine (capitular) and bigger chapter number according to the design
+* Improved `parseChapter` function
+* Changed the font used in the etymology section
+
+***
+
 #### 0.4.3 (Jan 10, 2020):
 * Improved code that prints the etymology to better find the correct words that'll be in italic/bold shape
 * Created WHB class that stores the design and styles of the layout
